@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hello, I'm Blaze318 📷
 
-<!--
-**Blaze318/Blaze318** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer. I break things, then fix them.
 
-Here are some ideas to get you started:
+### Daily drivers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python & PyTorch
+- Rust & Linux
+- Go & Docker
+- C#
+- Swift & iOS
+- Python & Flask
+- Rust & WebAssembly
+
+### Right now
+
+- 📚 Learning Lua and C#
+- 🧪 Exploring side projects
+- 🔨 Building a tiny web service
+
+### Things I'm into
+
+- CLI design
+- debugging
+
+### About me
+
+- 💬 Ask me about open source
+- 🌱 Learning Latvian and Hindi
+- 📍 Based in New Haven, United States
+- 🎯 Interested in CLI design and debugging
+
+### Off-screen
+
+- Loves dogs
+- Usually outside when the weather cooperates
+
+### Fun fact
+
+- ⚡ I own more keyboards than desks.
+
+_Thanks for stopping by!_
